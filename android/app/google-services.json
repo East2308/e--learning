@@ -1,0 +1,31 @@
+{
+  "_comment": "This is a placeholder Firebase configuration file.",
+  "_instructions": [
+    "To use this app with Firebase, you need to:",
+    "1. Go to https://console.firebase.google.com/",
+    "2. Create a new Firebase project",
+    "3. Add an Android app to your project",
+    "4. Register your app with package name: com.example.elearning_platform",
+    "5. Download the real google-services.json file",
+    "6. Replace this file with the downloaded google-services.json",
+    "7. Enable Authentication, Firestore, and Storage in Firebase Console",
+    "8. Configure authentication providers (Email/Password and Google)",
+    "9. Set up Firestore security rules",
+    "10. Configure Storage rules"
+  ],
+  "project_info": {
+    "project_number": "123456789012",
+    "project_id": "your-elearning-project",
+    "storage_bucket": "your-elearning-project.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:123456789012:android:abcdef123456789012345",
+        "android_client_info": {
+          "package_name": "com.example.elearning_platform"
+        }
+      }
+    }
+  ]
+}
